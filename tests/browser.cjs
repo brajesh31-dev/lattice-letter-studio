@@ -98,6 +98,8 @@ async function journey(browser,url,width,motion) {
   assert.equal(await l("undo").isDisabled(),true);await fit(page,width,motion);
   assert.equal((await page.goto(url+"work.html")).status(),200);
   await page.locator('a[href="bench.html?study=L"]').click();
+  await page.waitForURL("**/bench.html?study=L");
+  await l("cells").locator("button").nth(34).waitFor({state:"visible"});
   await text("applied","L / 5 × 7");await text("count",11);
   await symbols("L",["10000","10000","10000","10000","10000","10000","11111"]);
   await fit(page,width,motion);
