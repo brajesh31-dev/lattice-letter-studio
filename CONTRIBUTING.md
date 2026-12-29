@@ -1,0 +1,2 @@
+# Contributing
+Keep glyph patterns elementary, independently drawn and fictional. Do not import third-party typefaces, logos, assets or protected design source. Preserve exact coordinate mappings, native button semantics, and independent oracle plus real SVG fixture. Maintain text receipts and explicit preview constraints. Run deterministic and browser tests before proposing changes. No release or license authority implied.
