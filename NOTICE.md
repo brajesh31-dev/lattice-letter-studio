@@ -1,0 +1,2 @@
+# Original work and limits
+Lattice Letter Studio is fictional. Original elementary geometric patterns, independently authored source, art and narrative were produced for this project. Official Framer TYPO listing informed broad editorial hierarchy only; no proprietary layout, source, text, images, font files or marks copied. No real clients, commercial services, transactions, audio, license grant, release or package publication.
