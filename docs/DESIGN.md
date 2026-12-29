@@ -1,0 +1,4 @@
+# Modular editorial identity
+Warm paper, aubergine and vivid orange accents frame original elementary bit-grid forms. Each glyph has its own original SVG plate with modular squares and registration marks; cover combines the four symbols, mark is separate. The page hierarchy uses large editorial serif headline paired with precise grid labels rather than copied typography assets.
+The workbench pairs a native editable button lattice and a live applied SVG preview. Button bits are indicated by fill and text, with aria-pressed and row/column labels. The selected symbol's exact shape is rendered in repeated preview occurrences. SVGs wrap at narrow widths; actual grids remain bounded.
+The public official TYPO listing is only a broad editorial hierarchy reference. No template source, fonts, images or exact visual composition copied.
