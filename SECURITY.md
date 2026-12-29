@@ -1,0 +1,2 @@
+# Security
+The model allows only four symbol keys and validates exact binary grid shape. Preview text is uppercased, filtered to ACEL and capped8 characters, held in memory only. No personal information, accounts, storage, forms, uploads, credentials or external runtime calls exist. SVGs use namespace DOM creation and explicit numeric attributes; text uses textContent. Report reproducible issues with commit/browser and synthetic pattern, not private information. Pinned tooling and scoped deployment permissions used; no exhaustive guarantee.
